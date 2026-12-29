@@ -177,18 +177,18 @@ export const timeline = [
   },
   {
     date: 'Soon after',
-    title: 'The first real laugh',
-    text: 'The kind of laugh that makes you forget what you were worried about. I knew I wanted more of that sound.',
+    title: 'Constant dates and knowing you',
+    text: 'Took me a month to realize that i need you in my life forever.',
   },
   {
     date: 'Somewhere in between',
-    title: 'The late-night calls',
-    text: 'Sleepy voices, silly stories, and promises to talk tomorrow. Somehow, midnight became my favourite time zone.',
+    title: 'The ups and downs',
+    text: 'Exploring and experiencing with you,there was ups and downs but it was all worth it.',
   },
   {
     date: 'A favourite chapter',
-    title: 'The first “I love you”',
-    text: 'Three little words that made the whole world feel quieter, warmer, and a lot more like home.',
+    title: '"Us"',
+    text: 'Our story is my favourite chapter, and I can’t wait to write the next one with you.',
   },
   {
     date: person.birthday,
@@ -230,15 +230,16 @@ export const reasons = [
 ];
 
 export const wishes = [
-  'A year full of soft mornings, good coffee, and zero skipped desserts.',
-  'The courage to chase the things that make your eyes light up.',
-  'People who love you loudly, exactly as you are.',
-  'A hundred tiny moments that make you feel ridiculously lucky.',
-  'Every door you knock on opening into something better than you imagined.',
-  'A life that feels as beautiful as the way you make other people feel.',
-  'More laughter than your ribs can handle, and someone always there to catch you.',
-  'A front-row seat to every dream you have been quietly working toward.',
+  'Celebrating Eid in Malaysia with my friends and family.',
+  'Going on dates every weekend during our university days.',
+  'Going on road trips with you.',
+  'Exploring the world with you.',
+  'Even when we argue, kkkk.',
+  'Celebrating your graduation with your mom and brother.',
+  'Experiencing the jungle life in Bali.',
+  'Going on a hike with you.',
 ];
+
 
 /* ---------------------------------------------------------------------------
  * 9. Scrapbook: page copy
