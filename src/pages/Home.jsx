@@ -14,7 +14,7 @@ import { home, person, sender } from '../data/siteData'
 
 // Fixed presentation values — the whole choreography is sped up with one
 // multiplier so the JavaScript and CSS timings stay in sync.
-const HOME_SPEED = 0.55
+const HOME_SPEED = 0.4 // smaller = faster, bigger = slower
 const TITLE_TIMING = {
   happyStartSeconds: 4 * HOME_SPEED,
   birthdayStartSeconds: 5 * HOME_SPEED,

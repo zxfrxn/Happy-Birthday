@@ -36,25 +36,13 @@ const TIMELINE_STICKERS = [
 ]
 
 const MEMORY_ROTATIONS = [-3, 2.4, -1.6, 3, -2.2, 1.8]
-const STICKER_ROTATIONS = [-6, 4, -3, 6, -5, 3, -2, 5]
-
-const STICKER_WALL = [
-  { src: '/stickers/sticker-1.webp', caption: 'A rose for you' },
-  { src: '/stickers/sticker-2.webp', caption: 'One gold star' },
-  { src: '/stickers/sticker-3.webp', caption: 'Pressed flowers' },
-  { src: '/stickers/sticker-4.webp', caption: 'Paper heart' },
-  { src: '/stickers/sticker-5.webp', caption: 'A blue butterfly' },
-  { src: '/stickers/sticker-6.webp', caption: 'Lavender, just because' },
-  { src: '/stickers/cat-hugging.webp', caption: 'The two of us' },
-  { src: '/stickers/cat-glasses.webp', caption: 'Main-character energy' },
-]
 
 const NAV_ITEMS = [
   { id: 'memories', label: 'Memories' },
   { id: 'timeline', label: 'Timeline' },
   { id: 'reasons', label: 'Reasons' },
   { id: 'wish-jar', label: 'Wish Jar' },
-  { id: 'sticker-wall', label: 'Stickers' },
+  { id: 'cake', label: 'Cake' },
 ]
 
 const SECTIONS = {
@@ -81,10 +69,10 @@ const SECTIONS = {
     buttonAgain: 'Pick another moment',
     ariaLabel: 'Pick a moment',
   },
-  stickers: {
-    kicker: '05 — The sticker wall',
-    title: 'A few more things I saved for you',
-    subtitle: 'Flowers, stars, butterflies, and two cats who clearly know what love is.',
+  cake: {
+    kicker: '05 — One last thing',
+    title: 'Make a wish, sayang',
+    subtitle: 'Tap each candle to blow it out.',
   },
 }
 
@@ -245,6 +233,58 @@ const WishJar = () => (
   </svg>
 );
 
+
+const CANDLES = [0, 1, 2, 3, 4]
+
+const CAKE_CSS = `
+.cake { display: flex; flex-direction: column; align-items: center; }
+.cake__candles { display: flex; gap: 18px; align-items: flex-end; }
+.cake__candle { background: none; border: 0; padding: 0 6px; cursor: pointer; display: flex; flex-direction: column; align-items: center; }
+.cake__flame { width: 18px; height: 28px; border-radius: 50% 50% 45% 45%; background: radial-gradient(circle at 50% 70%, #fff6b0, #ffb02e 55%, #ff6a2e); box-shadow: 0 0 18px #ffc45c; animation: cakeFlicker .5s ease-in-out infinite alternate; }
+.cake__flame.is-out { visibility: hidden; }
+.cake__stick { width: 12px; height: 56px; border-radius: 4px; background: repeating-linear-gradient(45deg, #fff 0 6px, #e99caf 6px 12px); }
+.cake__top, .cake__base { border-radius: 18px 18px 8px 8px; box-shadow: 0 8px 18px rgba(90,40,40,.15); }
+.cake__top { width: min(260px, 70vw); height: 70px; background: linear-gradient(#fff3f5 0 30%, #f6b8c9 30%); }
+.cake__base { width: min(340px, 90vw); height: 90px; background: linear-gradient(#fff3f5 0 25%, #8b1a2b 25%); }
+.cake__message { margin: 26px 0 14px; font-size: 1.35rem; text-align: center; color: #8b1a2b; }
+@keyframes cakeFlicker { to { transform: scale(.85, 1.1) rotate(3deg); } }
+`
+
+const BirthdayCake = () => {
+  const [out, setOut] = useState([])
+  const done = out.length === CANDLES.length
+
+  const blow = (candle) => {
+    if (out.includes(candle)) return
+    const next = [...out, candle]
+    setOut(next)
+    if (next.length === CANDLES.length) {
+      confetti({ particleCount: 180, spread: 100, origin: { y: 0.7 } })
+    }
+  }
+
+  return (
+    <div className="cake" data-reveal>
+      <style>{CAKE_CSS}</style>
+      <div className="cake__candles">
+        {CANDLES.map((candle) => (
+          <button type="button" className="cake__candle" key={candle} onClick={() => blow(candle)} aria-label={`Blow out candle ${candle + 1}`}>
+            <span className={`cake__flame${out.includes(candle) ? ' is-out' : ''}`} />
+            <span className="cake__stick" />
+          </button>
+        ))}
+      </div>
+      <div className="cake__top" />
+      <div className="cake__base" />
+      <p className="cake__message" aria-live="polite">
+        {done ? `Happy birthday, ${person.name}! I hope every wish comes true ❤️` : `${CANDLES.length - out.length} candles left`}
+      </p>
+      {done && (
+        <button type="button" className="wish-button" onClick={() => setOut([])}>Light them again</button>
+      )}
+    </div>
+  )
+}
 
 const Scrapbook = () => {
   const [flippedCards, setFlippedCards] = useState(() => new Set())
@@ -509,22 +549,10 @@ const Scrapbook = () => {
         </div>
       </section>
 
-      <section className="scrapbook-section" aria-labelledby="sticker-wall-title">
-        <span id="sticker-wall" className="scrapbook-anchor" aria-hidden="true"></span>
-        <SectionHeading id="sticker-wall-title" {...SECTIONS.stickers} />
-
-        <div className="sticker-wall" data-reveal>
-          {STICKER_WALL.map((sticker, index) => (
-            <figure
-              className="sticker-tile"
-              key={sticker.src}
-              style={{ '--rotate': `${STICKER_ROTATIONS[index % STICKER_ROTATIONS.length]}deg` }}
-            >
-              <img src={sticker.src} alt="" loading="lazy" />
-              <figcaption>{sticker.caption}</figcaption>
-            </figure>
-          ))}
-        </div>
+      <section className="scrapbook-section" aria-labelledby="cake-title">
+        <span id="cake" className="scrapbook-anchor" aria-hidden="true"></span>
+        <SectionHeading id="cake-title" {...SECTIONS.cake} />
+        <BirthdayCake />
       </section>
 
       <footer className="scrapbook-footer">
