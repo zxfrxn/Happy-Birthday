@@ -104,7 +104,6 @@ const LoveLetter = () => {
                 Close {letter.name}'s letter
               </button>
               <p>{letter.msg}</p>
-              <cite>{letter.name}</cite>
             </blockquote>
           ))}
         </div>
