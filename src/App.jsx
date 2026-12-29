@@ -12,9 +12,9 @@ import OpeningAnimation from './components/OpeningAnimation'
 
 // Fixed presentation timings — not personal data, so they stay out of siteData.js.
 const OPENING_TIMINGS = {
-  animateOutAtMs: 8400,
-  showContentAtMs: 8600,
-  hideLoaderAtMs: 9000,
+  animateOutAtMs: 13000,
+  showContentAtMs: 13200,
+  hideLoaderAtMs: 13600,
 }
 
 const router = createBrowserRouter(createRoutesFromElements(
