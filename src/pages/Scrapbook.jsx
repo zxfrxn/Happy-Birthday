@@ -65,7 +65,7 @@ const SECTIONS = {
   },
   timeline: {
     kicker: '02 — How we got here',
-    title: 'A timeline of little miracles',
+    title: 'A timeline of our journey',
     subtitle: 'One line, a thousand tiny moments that led to today.',
   },
   reasons: {
@@ -74,12 +74,12 @@ const SECTIONS = {
     subtitle: 'Tap a card. There is more love hiding on the other side.',
   },
   wishJar: {
-    kicker: '04 — Make a wish',
-    title: 'The birthday wish jar',
-    subtitle: 'Draw a wish, close your eyes, and let the universe do the rest.',
-    button: 'Draw a wish',
-    buttonAgain: 'Draw another wish',
-    ariaLabel: 'Draw a birthday wish',
+    kicker: '04 — Our favorite moment',
+    title: 'memories worth a thousands',
+    subtitle: 'I enjoy all my time with you but here are some of my favorites.',
+    button: 'Pick a moment',
+    buttonAgain: 'Pick another moment',
+    ariaLabel: 'Pick a moment',
   },
   stickers: {
     kicker: '05 — The sticker wall',
