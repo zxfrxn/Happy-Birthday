@@ -75,7 +75,7 @@ const SECTIONS = {
   },
   wishJar: {
     kicker: '04 — Our favorite moment',
-    title: 'memories worth a thousands',
+    title: 'Memories worth a thousands',
     subtitle: 'I enjoy all my time with you but here are some of my favorites.',
     button: 'Pick a moment',
     buttonAgain: 'Pick another moment',
@@ -144,7 +144,7 @@ const SectionHeading = ({ id, kicker, title, subtitle }) => (
 
 
 const WishJar = () => (
-  <svg className="wish-jar__svg" viewBox="0 0 220 300" role="img" aria-label="A glass jar full of birthday wishes">
+  <svg className="wish-jar__svg" viewBox="0 0 220 300" role="img" aria-label="A glass jar full of moments">
     <defs>
       <linearGradient id="jarGlass" x1="0" x2="1">
         <stop offset="0" stopColor="#ffffff" stopOpacity="0.85" />
