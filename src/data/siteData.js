@@ -23,12 +23,13 @@ import portrait from '../assets/orihime.jpg';
 import stamp from '../assets/love.png';
 import heartLetter from '../assets/heart_letter.png';
 import mewmew from '../assets/mewmew.gif';
-import photo1 from '../assets/photo1.jpg';
-import photo2 from '../assets/photo2.jpg';
-import photo3 from '../assets/photo3.jpg';
-import photo4 from '../assets/photo4.jpg';
-import photo5 from '../assets/photo5.jpg';
-import photo6 from '../assets/photo6.jpg';
+import photo1 from '../assets/photo1.JPG';
+import photo2 from '../assets/photo2.JPG';
+import photo3 from '../assets/photo3.JPG';
+import photo4 from '../assets/photo4.JPG';
+import photo5 from '../assets/photo5.JPG';
+import photo6 from '../assets/photo6.JPG';
+
 
 /* ---------------------------------------------------------------------------
  * 1. The people
