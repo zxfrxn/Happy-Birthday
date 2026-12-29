@@ -23,6 +23,12 @@ import portrait from '../assets/orihime.jpg';
 import stamp from '../assets/love.png';
 import heartLetter from '../assets/heart_letter.png';
 import mewmew from '../assets/mewmew.gif';
+import photo1 from '../assets/photo1.jpg';
+import photo2 from '../assets/photo2.jpg';
+import photo3 from '../assets/photo3.jpg';
+import photo4 from '../assets/photo4.jpg';
+import photo5 from '../assets/photo5.jpg';
+import photo6 from '../assets/photo6.jpg';
 
 /* ---------------------------------------------------------------------------
  * 1. The people
@@ -116,52 +122,52 @@ export const home = {
 
 export const memories = [
   {
-    title: 'The first hello',
+    title: 'The first of our journey',
     date: 'Where it all began',
-    caption: 'A simple hello that quietly turned into the best part of my days.',
-    image: person.photo,
-    imageAlt: person.photoAlt,
+    caption: 'The day i asked you to be my gf.',
+    image: photo1,
+    imageAlt: 'Our photo',
     imageFit: 'cover',
   },
   {
-    title: 'Late-night talks',
-    date: '2 a.m. club',
-    caption: 'Conversations that never felt long enough, even when the sun came up.',
-    image: mewmew,
-    imageAlt: 'A tiny cat holding a heart',
-    imageFit: 'contain',
+    title: '1 year ago',
+    date: 'Last year birthday',
+    caption: 'The day we celebrate your birthday and bring you back into my life.',
+    image: photo2,
+    imageAlt: 'Our photo',
+    imageFit: 'cover',
   },
   {
     title: 'You + me',
     date: 'Our favourite equation',
     caption: 'Two little cats, one very big feeling. It has always been us.',
-    image: '/stickers/cat-hugging.webp',
-    imageAlt: 'Two kittens hugging',
-    imageFit: 'contain',
+    image: photo3,
+    imageAlt: 'Our photo',
+    imageFit: 'cover',
   },
   {
-    title: 'Flowers for you',
-    date: 'Just because',
-    caption: 'A tiny bouquet for the girl who makes absolutely everything bloom.',
-    image: '/stickers/sticker-3.webp',
-    imageAlt: 'Pressed flower bouquet sticker',
-    imageFit: 'contain',
+    title: 'Bali trip',
+    date: 'the one place on your wishlist',
+    caption: 'Watching the sunrise on a mountain was an unforgettable moment.',
+    image: photo4,
+    imageAlt: 'Our photo',
+    imageFit: 'cover',
   },
   {
-    title: 'The little things',
-    date: 'Kept on purpose',
-    caption: 'Songs, screenshots, inside jokes, and moments I kept because they were ours.',
-    image: heartLetter,
-    imageAlt: 'A fabric heart with a stitched arrow',
+    title: 'Shanghai',
+    date: 'Nihao fine shyt',
+    caption: 'Our first internation trip(not malaysia).',
+    image: photo5,
+    imageAlt: 'Our photo',
     imageFit: 'cover',
   },
   {
     title: 'Your main-character era',
     date: `Turning ${person.age}`,
-    caption: 'Glasses on, peace sign up, absolutely unstoppable. The world is yours.',
-    image: '/stickers/cat-glasses.webp',
-    imageAlt: 'A cat wearing glasses and a bow',
-    imageFit: 'contain',
+    caption: 'You will always be the main character in my life kk.',
+    image: photo6,
+    imageAlt: 'Our photo',
+    imageFit: 'cover',
   },
 ];
 
