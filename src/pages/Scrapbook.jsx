@@ -341,7 +341,7 @@ const Scrapbook = () => {
             />
           </svg>
           <div className="hero-photo">
-            <img src={person.photo} alt="" />
+            <img src={person.scrapCover} alt="" />
           </div>
           <img className="hero-tape" src={TAPE[0]} alt="" />
           <img className="hero-sticker hero-sticker--rose" src="/stickers/sticker-1.webp" alt="" />
