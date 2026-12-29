@@ -53,6 +53,27 @@ const App = () => {
       timers.forEach((timer) => window.clearTimeout(timer))
     }
   }, [])
+  useEffect(() => {
+    const music = new Audio('/music.mp3')
+    music.loop = true
+    music.volume = 0.5
+
+    const events = ['click', 'touchend', 'keydown']
+    const stopListening = () =>
+      events.forEach((e) => document.removeEventListener(e, play))
+    function play() {
+      music.play().then(stopListening).catch(() => {})
+    }
+
+    events.forEach((e) => document.addEventListener(e, play))
+    play()
+
+    return () => {
+      stopListening()
+      music.pause()
+    }
+  }, [])
+
 
   return (
     <>
