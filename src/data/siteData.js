@@ -203,7 +203,7 @@ export const timeline = [
   },
   {
     date: person.birthday,
-    title: `Today — your ${person.age}th birthday`,
+    title: `Today — your ${person.age}nd birthday`,
     text: 'And here we are: celebrating you, the person who made all of these little moments add up to something beautiful.',
     highlight: true,
   },
@@ -237,6 +237,18 @@ export const reasons = [
   {
     front: 'Your dreams',
     back: 'The way you light up when you talk about them is proof that the future is lucky to have you.',
+  },
+  {
+    front: 'Your care',
+    back: 'You make me feel looked after, even in the smallest ways.',
+  },
+  {
+    front: 'Your silly side',
+    back: 'You can turn the most boring day into something I laugh about later.',
+  },
+  {
+    front: 'Just you',
+    back: 'Nobody else could ever feel like home the way you do.',
   },
 ];
 
