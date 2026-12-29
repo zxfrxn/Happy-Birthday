@@ -48,9 +48,6 @@ export const person = {
   photoAlt: 'A portrait of Zhibek',
 };
 
-  photoAlt: 'A portrait of Trisha',
-};
-
 export const sender = {
   name: 'Arfa',
   signature: 'Your Best Boy friend, Arfa',
