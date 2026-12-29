@@ -709,7 +709,7 @@
 .boxMail .boxMail-container .card2 .card2-message-text {
     font-family: "Sriracha", "cursive";
     padding: 10px 0;
-    font-size: 20px;
+    font-size: 15px;
     line-height: 1.6;
     flex-grow: 1;
     overflow-y: auto;
@@ -834,7 +834,7 @@
     .boxMail .boxMail-container .card2 .card2-message-text {
         font-family: "Sriracha", "cursive";
         padding: 10px 0;
-        font-size: 16px;
+        font-size: 10px;
         line-height: 1.6;
         flex-grow: 1;
         overflow-y: auto;
