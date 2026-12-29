@@ -38,7 +38,7 @@ export const person = {
 };
 
 export const sender = {
-  name: 'Rexon',
+  name: 'Arfa',
   signature: 'Your Best Boy friend, Arfa',
 };
 
