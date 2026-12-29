@@ -93,7 +93,7 @@ const BookCanvas = ({ active, setActive }) => {
 
           {/* Photo frame */}
           <div className="userImg">
-            <img src={person.photo} alt={person.photoAlt} />
+            <img src={person.bookCover} alt={person.photoAlt} />
           </div>
 
           {/* Decorations */}
