@@ -29,6 +29,8 @@ import photo3 from '../assets/photo3.JPG';
 import photo4 from '../assets/photo4.JPG';
 import photo5 from '../assets/photo5.JPG';
 import photo6 from '../assets/photo6.JPG';
+import bookPhoto from '../assets/book.JPG';
+import scrapPhoto from '../assets/scrap.JPG';
 
 
 /* ---------------------------------------------------------------------------
@@ -41,6 +43,11 @@ export const person = {
   age: 22,
   birthday: '30 december',
   photo: portrait,
+  bookCover: bookPhoto,     
+  scrapCover: scrapPhoto,    
+  photoAlt: 'A portrait of Zhibek',
+};
+
   photoAlt: 'A portrait of Trisha',
 };
 
