@@ -29,17 +29,17 @@ import mewmew from '../assets/mewmew.gif';
  * ------------------------------------------------------------------------ */
 
 export const person = {
-  name: 'Trisha',
-  shortName: 'Trish',
-  age: 18,
-  birthday: '19 November',
+  name: 'Zhibek',
+  shortName: 'sayang',
+  age: 22,
+  birthday: '30 december',
   photo: portrait,
   photoAlt: 'A portrait of Trisha',
 };
 
 export const sender = {
   name: 'Rexon',
-  signature: 'Your Best Friend, Rexon',
+  signature: 'Your Best Boy friend, Arfa',
 };
 
 /* ---------------------------------------------------------------------------
@@ -47,16 +47,16 @@ export const sender = {
  * ------------------------------------------------------------------------ */
 
 export const littleLetter = {
-  from: 'Rajib',
-  date: '19 · 11 · 2026',
+  from: 'babe',
+  date: '30 · 12 · 2026',
   greeting: `My dearest ${person.name},`,
   paragraphs: [
-    'Happy 18th birthday! I hope this little letter finds you smiling in that way that makes every room feel warmer.',
+    'Happy 22th birthday! I hope this little letter finds you smiling in that way that makes every room feel warmer.',
     'Thank you for being the softest, bravest, most ridiculous part of my days. You turn ordinary moments into stories I want to keep forever.',
     'May this year be gentle with your heart, loud with your laughter, and full of every little thing you quietly wish for.',
   ],
-  closing: 'Always in your corner,',
-  signature: 'Rajib',
+  closing: 'Always in your heart,',
+  signature: 'babe',
   stamp,
 };
 
@@ -83,15 +83,19 @@ export const bigLetter = {
  * ------------------------------------------------------------------------ */
 
 export const loveNotes = [
-  'Wish you the happiest birthday',
-  'One picture from you can change my whole day, my whole mood, my whole heartbeat.',
-  'Even through screens and pixels, your laugh reaches me like sunlight through a window — warm, real, and impossible to forget.',
-  'Every notification from you feels like a heartbeat whispering, I’m here, and I love you.',
-  'Our messages might travel through wires, but every word you send lands straight in my heart.',
-  'Ever since we met, my heart knew where it wanted to stay — with you, in every soft moment, every smile, every quiet piece of forever.',
-  'You turned an ordinary day into a memory my heart refuses to forget. Since then, every moment with you has felt softer, brighter, and filled with a kind of peace only you bring.',
-  'Since our first conversation, you’ve been the quiet spark that changed my world, turning ordinary days into moments that feel beautifully meant to be.',
+  'I’m so lucky to have met you.',
+  'You make my ordinary days feel special.',
+  'Your smile is my favourite place to look.',
+  'I feel at home whenever I’m with you.',
+  'You’re the first person I want to tell everything.',
+  'Your laugh can fix my worst day.',
+  'I love the way your heart cares for people.',
+  'Life is softer and brighter with you in it.',
+  'I’m so proud of the person you are.',
+  'I’d choose you again, every single time.',
+  'Happy birthday, my love. I’m lucky to have you.',
 ];
+
 
 /* ---------------------------------------------------------------------------
  * 5. Home page labels
