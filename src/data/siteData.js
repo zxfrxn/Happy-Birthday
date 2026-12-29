@@ -71,10 +71,11 @@ export const bigLetter = {
   heading: 'To You!',
   paragraphs: [
     `Happy Birthday, ${person.name} ❤️`,
-    'From the moment we met, something in my life shifted — like the universe quietly guiding me toward someone meant for me. You brought warmth into the parts of me I didn’t even know were cold, and you expanded my days with a dimension I can only call my own.',
-    'On your birthday, I just want you to know this: I want you with me in every chapter, every storm, every sunshine, every tomorrow. No matter what comes, I’ll be on your side — always. I’ll choose you, protect you, stand with you, and love you in ways that remind you you’re never alone.',
-    'You’re not just another year older today… you’re the reason my life feels softer, brighter, and endlessly worth living. Happy Birthday.',
+    'Since we met, my life has changed for the better. You brought warmth into my heart and made my days brighter.',
+    'On your birthday, I want you to know that I want you beside me, through good days and hard ones. I’ll always choose you and stand by you.',
+    'You’re the reason my life feels softer and happier. Happy birthday, my love.',
   ],
+
   signature: sender.signature,
 };
 
