@@ -484,7 +484,7 @@ const Scrapbook = () => {
 
             return (
               <div
-                className={`reason-card${isFlipped ? ' is-flipped' : ''}`}
+                className={`reason-card is-visible${isFlipped ? ' is-flipped' : ''}`}
                 key={reason.front}
                 data-reveal
                 style={{ '--delay': `${index * 60}ms` }}
@@ -522,7 +522,7 @@ const Scrapbook = () => {
         <SectionHeading id="wish-jar-title" {...SECTIONS.wishJar} />
 
         <div className="wish-layout">
-          <div className={`wish-jar${jarShaking ? ' is-shaking' : ''}`} data-reveal aria-hidden="true">
+          <div className={`wish-jar is-visible${jarShaking ? ' is-shaking' : ''}`} data-reveal aria-hidden="true">
             <WishJar />
           </div>
 
